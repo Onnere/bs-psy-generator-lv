@@ -74,13 +74,19 @@
       { label: "RDW", aliases: ["RDW Eritr. anizocit.", "RDW"], units: ["%"] },
       { label: "WBC", aliases: ["Leikocīti", "WBC"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
       { label: "PLT", aliases: ["Trombocīti", "PLT"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
+      { label: "IPF", aliases: ["IPF"], units: ["%"] },
       { label: "NEU", aliases: ["Neitrofīli abs.", "Neitrofīlie abs.", "NEUT"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
       { label: "LYM", aliases: ["Limfocīti abs.", "LYMPH"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
       { label: "MON", aliases: ["Monocīti abs.", "MONO"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
       { label: "EOS", aliases: ["Eozinofīli abs.", "EOS"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
       { label: "BAS", aliases: ["Bazofīli abs.", "BASO"], units: ["×10⁹/L", "10e9/L", "10^9/L", "10⁹/L"] },
+      { label: "RET", aliases: ["Retikulocītu procentuālā daļa"], units: ["%"] },
+      { label: "RET#", aliases: ["Retikulocīti abs."], units: ["×10¹²/L", "10e12/L", "10^12/L", "10¹²/L"] },
+      { label: "IRF", aliases: ["Nenobriedušo retikulocītu daļa"], units: ["%"] },
+      { label: "RET-He", aliases: ["Retikulocītu hemoglobīna ekvivalents"], units: ["pg"] },
       { label: "EGĀ", aliases: ["EGĀ", "ESR"], units: ["mm/h", "mm/st"] },
       { label: "FER", aliases: ["Feritīns (Roche)", "Feritīns"], units: ["ng/mL"] },
+      { label: "EPO", aliases: ["Eritropoetīns"], units: ["mU/mL"] },
       { label: "Fe", aliases: ["Dzelzs", "Fe"], units: ["g/L"] },
       { label: "TRF", aliases: ["Transferīns"], units: ["pg/mL"] },
       { label: "Vit B12", aliases: ["Vitamīns B12 (Roche)", "Vitamīns B12"], units: ["pg/mL"] },
@@ -91,8 +97,10 @@
       { label: "ALAT", aliases: ["ALAT", "ALT"], units: ["U/L"] },
       { label: "ASAT", aliases: ["ASAT", "AST"], units: ["U/L"] },
       { label: "GGT", aliases: ["Gamma-glutamiltransfer", "Gamma-glutamiltransferāze", "GGT"], units: ["U/L"] },
+      { label: "LDH", aliases: ["Laktātdehidrogenāze"], units: ["U/L"] },
       { label: "AMY", aliases: ["Amilāze"], units: ["U/L"] },
-      { label: "ALP", aliases: ["Sārmainā fosfatāze"], units: ["mmol/L"] },
+      { label: "LIP", aliases: ["Lipāze"], units: ["U/L"] },
+      { label: "ALP", aliases: ["Sārmainā fosfatāze"], units: ["U/L"] },
       { label: "UREA", aliases: ["Urīnviela"], units: ["mmol/L"] },
       { label: "CREA", aliases: ["Kreatinīns", "CREA"], units: ["µmol/L", "umol/L"] },
       { label: "GFĀ", aliases: ["Glomerulārās filtrācijas ātrums", "GFĀ", "eGFR"], units: ["mL/min/1.73m²", "mL/min/1.73m2"] },
@@ -108,8 +116,17 @@
       { label: "D-dimēri", aliases: ["D-dimēri"], units: ["mg/L"] },
       { label: "Trombīna laiks", aliases: ["Trombīna laiks"], units: ["s"] },
       { label: "CRO", aliases: ["C reaktīvais olbaltums", "CRP", "CRO"], units: ["mg/L"] },
+      { label: "TProt", aliases: ["Kopējais olbaltums"], units: ["g/L"] },
+      { label: "ALB", aliases: ["Albumīns"], units: ["g/L"] },
+      { label: "ALB fr.", aliases: ["Albumīni"], units: ["%"] },
+      { label: "α1-glob.", aliases: ["Alfa-1 globulīni"], units: ["%"] },
+      { label: "α2-glob.", aliases: ["Alfa-2 globulīni"], units: ["%"] },
+      { label: "β1-glob.", aliases: ["Beta-1 globulīni"], units: ["%"] },
+      { label: "β2-glob.", aliases: ["Beta-2 globulīni"], units: ["%"] },
+      { label: "γ-glob.", aliases: ["Gamma globulīni"], units: ["%"] },
+      { label: "A/G", aliases: ["Albumīns/globulīni"], units: [] },
       { label: "RF", aliases: ["Reimatoīdais faktors", "RF"], units: ["IU/mL"] },
-      { label: "ASO", aliases: ["Antistreptolizīns O", "ASO"], units: ["mmol/L"] },
+      { label: "ASO", aliases: ["Antistreptolizīns O", "ASO"], units: ["IU/mL"] },
       { label: "Na", aliases: ["Nātrijs", "Na"], units: ["mmol/L"] },
       { label: "K", aliases: ["Kālijs", "K"], units: ["mmol/L"] },
       { label: "Cl", aliases: ["Hlorīdi", "Cl"], units: ["mmol/L"] },
@@ -128,6 +145,7 @@
       { label: "FT4", aliases: ["Brīvais tiroksīns FT4", "Brīvais T4", "FT4"], units: ["pmol/L"] },
       { label: "T3", aliases: ["Trijodtironīns - T3"], units: ["nmol/L"] },
       { label: "T4", aliases: ["Tiroksīns - T4"], units: ["nmol/L"] },
+      { label: "PTH", aliases: ["Parathormons", "PTH"], units: ["pg/mL"] },
       { label: "PRL", aliases: ["Prolaktīns"], units: ["mIU/L"] },
       { label: "STH", aliases: ["Somatotropais", "Somatotropais hormons"], units: ["ng/mL"] },
       { label: "Vit D", aliases: ["Vitamīns D kopējais"], units: ["ng/mL"] },
@@ -140,8 +158,9 @@
       { label: "Anti-HBc IgG", aliases: ["Anti Hbc", "Anti-HBc IgG"], units: [] },
       { label: "Anti-HBc IgM", aliases: ["Anti Hbc IgM", "Anti-HBc IgM"], units: [] },
       { label: "Anti-HCV", aliases: ["Hepatīta C antivielas", "Hepatīta C", "HCV antivielas", "Anti-HCV"], units: [] },
-      { label: "Borrelia IgG", aliases: ["Borrelia burgdorferi IgG", "Borrelia IgG"], units: ["NTU"] },
-      { label: "Borrelia IgM", aliases: ["Borrelia burgdorferi IgM", "Borrelia IgM"], units: ["NTU"] },
+      { label: "HCV Ag", aliases: ["Hepatīta C antigēns"], units: ["fmol/L"] },
+      { label: "Borrelia IgG", aliases: ["Borrelia burgdorferi IgG", "Borrelia IgG"], units: ["NTU", "U/mL"] },
+      { label: "Borrelia IgM", aliases: ["Borrelia burgdorferi IgM", "Borrelia IgM"], units: ["NTU", "U/mL"] },
       { label: "Anti-TBEV IgM", aliases: ["Anti Ērču encefalīta vīrusa IgM", "Ērču encefalīta vīrusa IgM"], units: ["NTU"] },
       { label: "M. pneumoniae IgG", aliases: ["Mycoplasma pneumoniae IgG"], units: ["RU/mL"] },
       { label: "M. pneumoniae IgM", aliases: ["Mycoplasma pneumoniae IgM"], units: ["index"] },
@@ -257,6 +276,51 @@
       return null;
     }
 
+    function parseReticulocytes(lines) {
+      const normalized = lines.map(normalizeText);
+      const results = [];
+
+      const add = (label, result, unit) => {
+        if (result === null || result === undefined || result === "") return;
+        if (!results.some((x) => x.label === label)) {
+          results.push({ label, result: String(result).replace(/,/g, "."), unit });
+        }
+      };
+
+      for (let i = 0; i < normalized.length; i++) {
+        const line = normalized[i];
+
+        // "Retikulocītu 1.51" + next line "procentuālā daļa"
+        let m = line.match(/^Retikulocītu\s+([<>]?\s*-?\d+(?:[.,]\d+)?)$/i);
+        if (m && /^procentuālā daļa$/i.test(normalized[i + 1] || "")) {
+          add("RET", m[1].trim(), "%");
+          continue;
+        }
+
+        // "Retikulocīti abs. 0.08"
+        m = line.match(/^Retikulocīti abs\.\s+([<>]?\s*-?\d+(?:[.,]\d+)?)/i);
+        if (m) {
+          add("RET#", m[1].trim(), "×10¹²/L");
+          continue;
+        }
+
+        // "Nenobriedušo 12.6" + next line "retikulocītu daļa"
+        m = line.match(/^Nenobriedušo\s+([<>]?\s*-?\d+(?:[.,]\d+)?)$/i);
+        if (m && /^retikulocītu daļa$/i.test(normalized[i + 1] || "")) {
+          add("IRF", m[1].trim(), "%");
+          continue;
+        }
+
+        // "Retikulocītu 32.2" + "hemoglobīna" + "ekvivalents"
+        m = line.match(/^Retikulocītu\s+([<>]?\s*-?\d+(?:[.,]\d+)?)$/i);
+        if (m && /^hemoglobīna$/i.test(normalized[i + 1] || "") && /^ekvivalents$/i.test(normalized[i + 2] || "")) {
+          add("RET-He", m[1].trim(), "pg");
+        }
+      }
+
+      return results;
+    }
+
     function getSection(lines, startMarker, stopMarkers) {
       const startIdx = lines.findIndex((line) => normalizeText(line) === startMarker);
       if (startIdx === -1) return [];
@@ -336,8 +400,17 @@
       add("Anti-HBc IgG", txt(/Anti Hbc\s+(Negatīvs|Pozitīvs)(?!\s*IgM)/i));
       add("Anti-HBc IgM", txt(/Anti Hbc IgM\s+(Negatīvs|Pozitīvs)/i));
       add("Anti-HCV", txt(/Hepatīta C\s+(Negatīvs|Pozitīvs)\s+antivielas/i) || txt(/Hepatīta C antivielas\s+(Negatīvs|Pozitīvs)/i));
-      add("Borrelia IgG", num(/Borrelia burgdorferi\s+([0-9.,]+)\s+IgG/i), "NTU");
-      add("Borrelia IgM", num(/Borrelia burgdorferi\s+([0-9.,]+)\s+IgM/i), "NTU");
+      add("HCV Ag", num(/^Hepatīta C antigēns\s+([<>]?\s*\d+(?:[.,]\d+)?)/im), "fmol/L");
+      for (let i = 0; i < normalizedLines.length; i++) {
+        const line = normalizedLines[i];
+        const m = line.match(/^Borrelia burgdorferi\s+(\d+(?:[.,]\d+)?)\s*(IgG|IgM)?$/i);
+        if (!m) continue;
+        const type = m[2] || (normalizedLines[i + 1] || "").match(/^(IgG|IgM)$/i)?.[1];
+        if (!type) continue;
+        const unitMatch = (normalizedLines[i - 1] || "").match(/^(NTU|U\/mL)(?:\s|$)/i);
+        const unit = unitMatch ? (/^NTU$/i.test(unitMatch[1]) ? "NTU" : "U/mL") : "";
+        add("Borrelia " + (/igg/i.test(type) ? "IgG" : "IgM"), m[1].replace(/,/g, "."), unit);
+      }
       add("Anti-TBEV IgM", num(/Anti Ērču encefalīta\s+([0-9.,]+)\s+vīrusa IgM/i), "NTU");
 
       return results;
@@ -365,6 +438,51 @@
 
       // Fēču izmeklējumi
       add("apslēptās asinis fēcēs", txt(/Apslēptās asinis fēcēs\s+(Negatīvs|Pozitīvs)/i));
+
+      // Koprogramma: read only inside its own section, never reference ranges or comments.
+      const koproStart = normalizedLines.findIndex(line => /^Koprogramma\b/i.test(line));
+      if (koproStart !== -1) {
+        const stop = normalizedLines.findIndex((line, i) => i > koproStart &&
+          /^(Materiāls paņemts:|Rezultātus pārbaudīja|Pārskata sastādīšanas datums:|Mikrobioloģija|ANTIBIOGRAM)/i.test(line));
+        const section = normalizedLines.slice(koproStart + 1, stop === -1 ? undefined : stop);
+        const specs = [
+          ["konsistence", /^Konsistence\s+(.+)$/i],
+          ["krāsa", /^Krāsa\s+(.+)$/i],
+          ["reakcija", /^Reakcija\s+(.+)$/i],
+          ["virspusējas gļotas", /^Virspusējas gļotas\s+(.+)$/i],
+          ["caurjauktas gļotas", /^Caurjauktas gļotas\s+(.+)$/i],
+          ["leikocīti", /^Leikocīti\s+(.+)$/i],
+          ["leikocīti gļotās", /^Leikocīti gļotās\s+(.+)$/i],
+          ["eritrocīti", /^Eritrocīti\s+(.+)$/i],
+          ["epitēlija šūnas", /^Epitēlija šūnas\s+(.+)$/i],
+          ["saistaudi", /^Saistaudi\s+(.+)$/i],
+          ["sagremojamā stādu barība", /^Sagremojamā\s+([+\-]+)$/i],
+          ["nesagremojamā stādu barība", /^Nesagremojamā\s+([+\-]+)$/i],
+          ["izmainītās muskuļu šķiedras", /^Izmainītās muskuļu\s+([+\-]+)$/i],
+          ["neizmainītās muskuļu šķiedras", /^Neizmainītās\s+([+\-]+)$/i],
+          ["neitrālie tauki", /^Neitrālie tauki\s+(.+)$/i],
+          ["taukskābes", /^Taukskābes\s+(.+)$/i],
+          ["ziepes", /^Ziepes\s+(.+)$/i],
+          ["ciete ārpus šūnām", /^Ciete ārpus šūnām\s+(.+)$/i],
+          ["ciete šūnās", /^Ciete šūnās\s+(.+)$/i],
+          ["jodofīlā flora", /^Jodofīlā flora\s+(.+)$/i],
+          ["baktērijas", /^Baktērijas\s+(.+)$/i],
+          ["slēptās asinis", /^Slēptās asinis\s+(.+)$/i],
+          ["parazītu oliņas", /^Parazītu oliņas\s+(.+)$/i],
+          ["parazīti", /^Parazīti\s+(.+)$/i],
+          ["zarnu vienšūņi un to cistas", /^Zarnu vienšūņi un\s+(.+)$/i]
+        ];
+        for (const [label, pattern] of specs) {
+          for (const line of section) {
+            const match = line.match(pattern);
+            if (!match) continue;
+            const value = match[1].trim();
+            if (/^(?:[+\-]+|[\p{L}]+(?:\s+[\p{L}]+)*)$/u.test(value))
+              add(label, value.toLowerCase());
+            break;
+          }
+        }
+      }
 
       // Mikrobioloģija / kultūras
       add(
@@ -449,7 +567,7 @@
       const hasStool = stool.length > 0;
       const hasAntibiogram = antibiogram.length > 0;
 
-      let header = `${date} Pilna asins aina, bioķīmija:`;
+      let header = `${date} Asins analīzes:`;
       if (!hasBlood && !hasUrine && (hasStool || hasAntibiogram)) {
         header = `${date}:`;
       }
@@ -506,11 +624,12 @@
       const infectLines = getSection(lines, "Infektoloģija", ["Klīniskās analīzes", "Urīna analīze ar stripu", "Materiāls paņemts:", "Materiāls:"]);
       const urineLines = getSection(lines, "Urīna analīze ar stripu", ["Materiāls paņemts:", "Materiāls:"]);
 
-      const hemaConfig = BLOOD_ITEMS.filter((x) => ["RBC","HGB","HCT","MCV","MCH","MCHC","RDW","WBC","PLT","NEU","LYM","MON","EOS","BAS","EGĀ"].includes(x.label));
-      const chemConfig = BLOOD_ITEMS.filter((x) => ["FER","Fe","TRF","Vit B12","Akt. Vit B12","Vit B9","kop. BIL","tieš. BIL","ALAT","ASAT","GGT","AMY","ALP","UREA","CREA","GFĀ","Urīnskābe","Gly","HbA1c","Troponīns T","Troponīns I","Protrombīns","INR","APTL","Fibrinogēns","D-dimēri","Trombīna laiks","CRO","RF","ASO","Na","K","Cl","Mg","Ca","P","Li","Kop. holesterīns","ABL","ZBL","Ne-ABL","Remnantu hol-s","TG","TSH","FT3","FT4","T3","T4","PRL","STH","Vit D","Kop. PSA"].includes(x.label));
+      const hemaConfig = BLOOD_ITEMS.filter((x) => ["RBC","HGB","HCT","MCV","MCH","MCHC","RDW","WBC","PLT","IPF","NEU","LYM","MON","EOS","BAS","EGĀ","RET","RET#","IRF","RET-He"].includes(x.label));
+      const chemConfig = BLOOD_ITEMS.filter((x) => ["FER","EPO","Fe","TRF","Vit B12","Akt. Vit B12","Vit B9","kop. BIL","tieš. BIL","ALAT","ASAT","GGT","LDH","AMY","LIP","ALP","UREA","CREA","GFĀ","Urīnskābe","Gly","HbA1c","Troponīns T","Troponīns I","Protrombīns","INR","APTL","Fibrinogēns","D-dimēri","Trombīna laiks","CRO","TProt","ALB","ALB fr.","α1-glob.","α2-glob.","β1-glob.","β2-glob.","γ-glob.","A/G","RF","ASO","Na","K","Cl","Mg","Ca","P","Li","Kop. holesterīns","ABL","ZBL","Ne-ABL","Remnantu hol-s","TG","TSH","FT3","FT4","T3","T4","PTH","PRL","STH","Vit D","Kop. PSA"].includes(x.label));
 
       let blood = [
         ...parseOrdered(hematologyLines, hemaConfig),
+        ...parseReticulocytes(hematologyLines),
         ...parseOrdered(chemistryLines, chemConfig),
         ...parseInfectSection(infectLines)
       ];
@@ -520,6 +639,9 @@
         if (gfr) blood.push(gfr);
       }
 
+      blood = blood.filter((item, index, arr) =>
+        arr.findIndex((x) => x.label === item.label) === index
+      );
       blood = sortByConfig(blood, BLOOD_ITEMS);
 
       const urine = parseOrdered(urineLines, URINE_ITEMS);
@@ -616,6 +738,6 @@
       toggleDebugBtn.textContent = debugOpen ? "Paslēpt" : "Parādīt";
     });
   </script>
-<h4>20.05.2026 © Psihiatrs Anžejs Dmuhovskis 86770063374</h4>
+<h4>08.12.2026 © Psihiatrs Anžejs Dmuhovskis 86770063374</h4>
 </body>
 </html>
